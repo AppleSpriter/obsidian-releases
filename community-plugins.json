@@ -42817,5 +42817,12 @@
     "author": "kihoon shin",
     "description": "Sync your vault with your own NAS or any WebDAV server. Two-way sync across desktop and mobile, with causal conflict resolution and mass-delete protection. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "illuwa/illuwa-nas-sync"
+  },
+  {
+    "id": "daily-prefix-notes",
+    "name": "Daily Notes Prefix Matcher",
+    "author": "AppleSpriter",
+    "description": "Open today's daily note by matching the date prefix in its filename.",
+    "repo": "AppleSpriter/obsidian-daily-notes-prefix-matcher-plugin"
   }
 ]
